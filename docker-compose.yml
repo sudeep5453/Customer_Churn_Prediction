@@ -1,0 +1,58 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: churninsight-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-churninsight}
+      POSTGRES_USER: ${POSTGRES_USER:-churninsight}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-churninsight_change_me}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-churninsight}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: churninsight-backend
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-churninsight}:${POSTGRES_PASSWORD:-churninsight_change_me}@postgres:5432/${POSTGRES_DB:-churninsight}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-change-me-in-production-use-strong-secret}
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
+      - ./reports:/app/reports
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:8000/api/health"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: http://localhost:8000/api
+    container_name: churninsight-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  pgdata:

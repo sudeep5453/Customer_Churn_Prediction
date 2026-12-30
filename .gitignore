@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+*.local
+npm-debug.log*
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Temp & IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+playwright-report/
+test-results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Runtime generated exports & rollback snapshots
+artifacts/*/batch_exports/
+artifacts/*/model_history/

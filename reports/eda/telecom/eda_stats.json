@@ -1,0 +1,456 @@
+{
+  "dataset_id": "telecom",
+  "display_name": "Telecom Customer Churn (OpenML 40701)",
+  "row_count": 5000,
+  "column_count": 21,
+  "duplicate_rows": 0,
+  "missing_values": {
+    "customer_id": 0,
+    "state": 0,
+    "account_length": 0,
+    "area_code": 0,
+    "international_plan": 0,
+    "voice_mail_plan": 0,
+    "number_vmail_messages": 0,
+    "total_day_minutes": 0,
+    "total_day_calls": 0,
+    "total_day_charge": 0,
+    "total_eve_minutes": 0,
+    "total_eve_calls": 0,
+    "total_eve_charge": 0,
+    "total_night_minutes": 0,
+    "total_night_calls": 0,
+    "total_night_charge": 0,
+    "total_intl_minutes": 0,
+    "total_intl_calls": 0,
+    "total_intl_charge": 0,
+    "customer_service_calls": 0,
+    "churn": 0
+  },
+  "missing_total": 0,
+  "target_distribution": {
+    "retain_0": 4293,
+    "churn_1": 707,
+    "churn_rate": 0.1414,
+    "imbalance_ratio": 6.072
+  },
+  "numeric_summary": {
+    "account_length": {
+      "count": 5000,
+      "mean": 100.259,
+      "std": 39.695,
+      "min": 1.0,
+      "median": 100.0,
+      "max": 243.0,
+      "skew": 0.109
+    },
+    "number_vmail_messages": {
+      "count": 5000,
+      "mean": 7.755,
+      "std": 13.546,
+      "min": 0.0,
+      "median": 0.0,
+      "max": 52.0,
+      "skew": 1.35
+    },
+    "total_day_minutes": {
+      "count": 5000,
+      "mean": 180.289,
+      "std": 53.895,
+      "min": 0.0,
+      "median": 180.1,
+      "max": 351.5,
+      "skew": -0.012
+    },
+    "total_day_calls": {
+      "count": 5000,
+      "mean": 100.029,
+      "std": 19.831,
+      "min": 0.0,
+      "median": 100.0,
+      "max": 165.0,
+      "skew": -0.085
+    },
+    "total_day_charge": {
+      "count": 5000,
+      "mean": 30.65,
+      "std": 9.162,
+      "min": 0.0,
+      "median": 30.62,
+      "max": 59.76,
+      "skew": -0.012
+    },
+    "total_eve_minutes": {
+      "count": 5000,
+      "mean": 200.637,
+      "std": 50.551,
+      "min": 0.0,
+      "median": 201.0,
+      "max": 363.7,
+      "skew": -0.011
+    },
+    "total_eve_calls": {
+      "count": 5000,
+      "mean": 100.191,
+      "std": 19.826,
+      "min": 0.0,
+      "median": 100.0,
+      "max": 170.0,
+      "skew": -0.02
+    },
+    "total_eve_charge": {
+      "count": 5000,
+      "mean": 17.054,
+      "std": 4.297,
+      "min": 0.0,
+      "median": 17.09,
+      "max": 30.91,
+      "skew": -0.011
+    },
+    "total_night_minutes": {
+      "count": 5000,
+      "mean": 200.392,
+      "std": 50.528,
+      "min": 0.0,
+      "median": 200.4,
+      "max": 395.0,
+      "skew": 0.019
+    },
+    "total_night_calls": {
+      "count": 5000,
+      "mean": 99.919,
+      "std": 19.959,
+      "min": 0.0,
+      "median": 100.0,
+      "max": 175.0,
+      "skew": 0.002
+    },
+    "total_night_charge": {
+      "count": 5000,
+      "mean": 9.018,
+      "std": 2.274,
+      "min": 0.0,
+      "median": 9.02,
+      "max": 17.77,
+      "skew": 0.019
+    },
+    "total_intl_minutes": {
+      "count": 5000,
+      "mean": 10.262,
+      "std": 2.761,
+      "min": 0.0,
+      "median": 10.3,
+      "max": 20.0,
+      "skew": -0.21
+    },
+    "total_intl_calls": {
+      "count": 5000,
+      "mean": 4.435,
+      "std": 2.457,
+      "min": 0.0,
+      "median": 4.0,
+      "max": 20.0,
+      "skew": 1.361
+    },
+    "total_intl_charge": {
+      "count": 5000,
+      "mean": 2.771,
+      "std": 0.746,
+      "min": 0.0,
+      "median": 2.78,
+      "max": 5.4,
+      "skew": -0.21
+    },
+    "customer_service_calls": {
+      "count": 5000,
+      "mean": 1.57,
+      "std": 1.306,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 9.0,
+      "skew": 1.042
+    }
+  },
+  "outlier_summary_iqr": {
+    "account_length": {
+      "q1": 73.0,
+      "q3": 127.0,
+      "iqr": 54.0,
+      "lower_fence": -8.0,
+      "upper_fence": 208.0,
+      "outlier_count": 24,
+      "outlier_pct": 0.48
+    },
+    "number_vmail_messages": {
+      "q1": 0.0,
+      "q3": 17.0,
+      "iqr": 17.0,
+      "lower_fence": -25.5,
+      "upper_fence": 42.5,
+      "outlier_count": 60,
+      "outlier_pct": 1.2
+    },
+    "total_day_minutes": {
+      "q1": 143.7,
+      "q3": 216.2,
+      "iqr": 72.5,
+      "lower_fence": 34.95,
+      "upper_fence": 324.95,
+      "outlier_count": 34,
+      "outlier_pct": 0.68
+    },
+    "total_day_calls": {
+      "q1": 87.0,
+      "q3": 113.0,
+      "iqr": 26.0,
+      "lower_fence": 48.0,
+      "upper_fence": 152.0,
+      "outlier_count": 35,
+      "outlier_pct": 0.7
+    },
+    "total_day_charge": {
+      "q1": 24.43,
+      "q3": 36.75,
+      "iqr": 12.32,
+      "lower_fence": 5.95,
+      "upper_fence": 55.23,
+      "outlier_count": 34,
+      "outlier_pct": 0.68
+    },
+    "total_eve_minutes": {
+      "q1": 166.375,
+      "q3": 234.1,
+      "iqr": 67.725,
+      "lower_fence": 64.788,
+      "upper_fence": 335.688,
+      "outlier_count": 43,
+      "outlier_pct": 0.86
+    },
+    "total_eve_calls": {
+      "q1": 87.0,
+      "q3": 114.0,
+      "iqr": 27.0,
+      "lower_fence": 46.5,
+      "upper_fence": 154.5,
+      "outlier_count": 27,
+      "outlier_pct": 0.54
+    },
+    "total_eve_charge": {
+      "q1": 14.14,
+      "q3": 19.9,
+      "iqr": 5.76,
+      "lower_fence": 5.5,
+      "upper_fence": 28.54,
+      "outlier_count": 42,
+      "outlier_pct": 0.84
+    },
+    "total_night_minutes": {
+      "q1": 166.9,
+      "q3": 234.7,
+      "iqr": 67.8,
+      "lower_fence": 65.2,
+      "upper_fence": 336.4,
+      "outlier_count": 39,
+      "outlier_pct": 0.78
+    },
+    "total_night_calls": {
+      "q1": 87.0,
+      "q3": 113.0,
+      "iqr": 26.0,
+      "lower_fence": 48.0,
+      "upper_fence": 152.0,
+      "outlier_count": 43,
+      "outlier_pct": 0.86
+    },
+    "total_night_charge": {
+      "q1": 7.51,
+      "q3": 10.56,
+      "iqr": 3.05,
+      "lower_fence": 2.935,
+      "upper_fence": 15.135,
+      "outlier_count": 39,
+      "outlier_pct": 0.78
+    },
+    "total_intl_minutes": {
+      "q1": 8.5,
+      "q3": 12.0,
+      "iqr": 3.5,
+      "lower_fence": 3.25,
+      "upper_fence": 17.25,
+      "outlier_count": 72,
+      "outlier_pct": 1.44
+    },
+    "total_intl_calls": {
+      "q1": 3.0,
+      "q3": 6.0,
+      "iqr": 3.0,
+      "lower_fence": -1.5,
+      "upper_fence": 10.5,
+      "outlier_count": 118,
+      "outlier_pct": 2.36
+    },
+    "total_intl_charge": {
+      "q1": 2.3,
+      "q3": 3.24,
+      "iqr": 0.94,
+      "lower_fence": 0.89,
+      "upper_fence": 4.65,
+      "outlier_count": 72,
+      "outlier_pct": 1.44
+    },
+    "customer_service_calls": {
+      "q1": 1.0,
+      "q3": 2.0,
+      "iqr": 1.0,
+      "lower_fence": -0.5,
+      "upper_fence": 3.5,
+      "outlier_count": 399,
+      "outlier_pct": 7.98
+    }
+  },
+  "categorical_churn_rates": {
+    "state": [
+      {
+        "category": "49.0",
+        "count": 158,
+        "churn_rate": 0.1392
+      },
+      {
+        "category": "23.0",
+        "count": 125,
+        "churn_rate": 0.16
+      },
+      {
+        "category": "1.0",
+        "count": 124,
+        "churn_rate": 0.1048
+      },
+      {
+        "category": "13.0",
+        "count": 119,
+        "churn_rate": 0.1176
+      },
+      {
+        "category": "45.0",
+        "count": 118,
+        "churn_rate": 0.0508
+      },
+      {
+        "category": "43.0",
+        "count": 116,
+        "churn_rate": 0.2241
+      },
+      {
+        "category": "35.0",
+        "count": 116,
+        "churn_rate": 0.1293
+      },
+      {
+        "category": "50.0",
+        "count": 115,
+        "churn_rate": 0.0957
+      },
+      {
+        "category": "34.0",
+        "count": 114,
+        "churn_rate": 0.1754
+      },
+      {
+        "category": "37.0",
+        "count": 114,
+        "churn_rate": 0.1579
+      },
+      {
+        "category": "31.0",
+        "count": 112,
+        "churn_rate": 0.25
+      },
+      {
+        "category": "44.0",
+        "count": 112,
+        "churn_rate": 0.1429
+      },
+      {
+        "category": "48.0",
+        "count": 106,
+        "churn_rate": 0.0755
+      },
+      {
+        "category": "21.0",
+        "count": 103,
+        "churn_rate": 0.1845
+      },
+      {
+        "category": "22.0",
+        "count": 103,
+        "churn_rate": 0.1748
+      }
+    ],
+    "area_code": [
+      {
+        "category": "415",
+        "count": 2495,
+        "churn_rate": 0.1387
+      },
+      {
+        "category": "408",
+        "count": 1259,
+        "churn_rate": 0.1406
+      },
+      {
+        "category": "510",
+        "count": 1246,
+        "churn_rate": 0.1477
+      }
+    ],
+    "international_plan": [
+      {
+        "category": "No",
+        "count": 4527,
+        "churn_rate": 0.1122
+      },
+      {
+        "category": "Yes",
+        "count": 473,
+        "churn_rate": 0.4207
+      }
+    ],
+    "voice_mail_plan": [
+      {
+        "category": "No",
+        "count": 3677,
+        "churn_rate": 0.1645
+      },
+      {
+        "category": "Yes",
+        "count": 1323,
+        "churn_rate": 0.0771
+      }
+    ]
+  },
+  "correlation_with_target": {
+    "account_length": 0.0212,
+    "number_vmail_messages": -0.0976,
+    "total_day_minutes": 0.2077,
+    "total_day_calls": 0.0161,
+    "total_day_charge": 0.2077,
+    "total_eve_minutes": 0.0893,
+    "total_eve_calls": -0.0063,
+    "total_eve_charge": 0.0893,
+    "total_night_minutes": 0.0457,
+    "total_night_calls": -0.007,
+    "total_night_charge": 0.0457,
+    "total_intl_minutes": 0.0633,
+    "total_intl_calls": -0.0469,
+    "total_intl_charge": 0.0633,
+    "customer_service_calls": 0.2126
+  },
+  "plots": [
+    "target_distribution.png",
+    "correlation_heatmap.png",
+    "numeric_distributions.png",
+    "outlier_boxplots.png",
+    "service_calls_vs_churn.png",
+    "plans_vs_churn.png"
+  ]
+}

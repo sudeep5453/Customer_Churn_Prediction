@@ -1,0 +1,232 @@
+{
+  "dataset_id": "telecom",
+  "model_version": "telecom-v20261230075012",
+  "selected_model_key": "hist_gradient_boosting",
+  "selected_calibration_method": "isotonic",
+  "models_calibration_comparison": {
+    "random_forest": {
+      "uncalibrated": {
+        "method": "uncalibrated",
+        "oof_brier": 0.038839,
+        "oof_ece": 0.07858,
+        "oof_log_loss": 0.178594,
+        "oof_pr_auc": 0.886813,
+        "oof_f1": 0.904348,
+        "score": 0.078129,
+        "threshold": 0.42
+      },
+      "sigmoid": {
+        "method": "sigmoid",
+        "oof_brier": 0.028585,
+        "oof_ece": 0.021776,
+        "oof_log_loss": 0.134431,
+        "oof_pr_auc": 0.889667,
+        "oof_f1": 0.896552,
+        "score": 0.039473,
+        "threshold": 0.385
+      },
+      "isotonic": {
+        "method": "isotonic",
+        "oof_brier": 0.026239,
+        "oof_ece": 0.004021,
+        "oof_log_loss": 0.122625,
+        "oof_pr_auc": 0.882587,
+        "oof_f1": 0.893013,
+        "score": 0.028249499999999997,
+        "threshold": 0.43
+      }
+    },
+    "xgboost_baseline": {
+      "uncalibrated": {
+        "method": "uncalibrated",
+        "oof_brier": 0.02512,
+        "oof_ece": 0.032485,
+        "oof_log_loss": 0.127953,
+        "oof_pr_auc": 0.892554,
+        "oof_f1": 0.916213,
+        "score": 0.041362499999999996,
+        "threshold": 0.31
+      },
+      "sigmoid": {
+        "method": "sigmoid",
+        "oof_brier": 0.022562,
+        "oof_ece": 0.008233,
+        "oof_log_loss": 0.110717,
+        "oof_pr_auc": 0.893469,
+        "oof_f1": 0.918212,
+        "score": 0.0266785,
+        "threshold": 0.36
+      },
+      "isotonic": {
+        "method": "isotonic",
+        "oof_brier": 0.021835,
+        "oof_ece": 0.002585,
+        "oof_log_loss": 0.106313,
+        "oof_pr_auc": 0.89255,
+        "oof_f1": 0.917031,
+        "score": 0.0231275,
+        "threshold": 0.395
+      }
+    },
+    "xgboost_tuned": {
+      "uncalibrated": {
+        "method": "uncalibrated",
+        "oof_brier": 0.031472,
+        "oof_ece": 0.076391,
+        "oof_log_loss": 0.159657,
+        "oof_pr_auc": 0.892966,
+        "oof_f1": 0.915033,
+        "score": 0.0696675,
+        "threshold": 0.475
+      },
+      "sigmoid": {
+        "method": "sigmoid",
+        "oof_brier": 0.027861,
+        "oof_ece": 0.021245,
+        "oof_log_loss": 0.13086,
+        "oof_pr_auc": 0.892939,
+        "oof_f1": 0.900329,
+        "score": 0.038483500000000004,
+        "threshold": 0.56
+      },
+      "isotonic": {
+        "method": "isotonic",
+        "oof_brier": 0.024449,
+        "oof_ece": 0.005919,
+        "oof_log_loss": 0.118127,
+        "oof_pr_auc": 0.88894,
+        "oof_f1": 0.908891,
+        "score": 0.0274085,
+        "threshold": 0.46
+      }
+    },
+    "lightgbm": {
+      "uncalibrated": {
+        "method": "uncalibrated",
+        "oof_brier": 0.023002,
+        "oof_ece": 0.022072,
+        "oof_log_loss": 0.187811,
+        "oof_pr_auc": 0.896131,
+        "oof_f1": 0.913043,
+        "score": 0.034038,
+        "threshold": 0.53
+      },
+      "sigmoid": {
+        "method": "sigmoid",
+        "oof_brier": 0.022923,
+        "oof_ece": 0.011463,
+        "oof_log_loss": 0.115468,
+        "oof_pr_auc": 0.896488,
+        "oof_f1": 0.916213,
+        "score": 0.0286545,
+        "threshold": 0.37
+      },
+      "isotonic": {
+        "method": "isotonic",
+        "oof_brier": 0.022347,
+        "oof_ece": 0.002871,
+        "oof_log_loss": 0.111336,
+        "oof_pr_auc": 0.891557,
+        "oof_f1": 0.915033,
+        "score": 0.023782499999999998,
+        "threshold": 0.375
+      }
+    },
+    "catboost": {
+      "uncalibrated": {
+        "method": "uncalibrated",
+        "oof_brier": 0.024207,
+        "oof_ece": 0.023768,
+        "oof_log_loss": 0.121926,
+        "oof_pr_auc": 0.892328,
+        "oof_f1": 0.916213,
+        "score": 0.036091,
+        "threshold": 0.57
+      },
+      "sigmoid": {
+        "method": "sigmoid",
+        "oof_brier": 0.022275,
+        "oof_ece": 0.005427,
+        "oof_log_loss": 0.108363,
+        "oof_pr_auc": 0.89377,
+        "oof_f1": 0.913607,
+        "score": 0.0249885,
+        "threshold": 0.31
+      },
+      "isotonic": {
+        "method": "isotonic",
+        "oof_brier": 0.022279,
+        "oof_ece": 0.001866,
+        "oof_log_loss": 0.110832,
+        "oof_pr_auc": 0.895,
+        "oof_f1": 0.911861,
+        "score": 0.023212,
+        "threshold": 0.37
+      }
+    },
+    "hist_gradient_boosting": {
+      "uncalibrated": {
+        "method": "uncalibrated",
+        "oof_brier": 0.024881,
+        "oof_ece": 0.013286,
+        "oof_log_loss": 0.124485,
+        "oof_pr_auc": 0.892005,
+        "oof_f1": 0.910891,
+        "score": 0.031523999999999996,
+        "threshold": 0.895
+      },
+      "sigmoid": {
+        "method": "sigmoid",
+        "oof_brier": 0.022707,
+        "oof_ece": 0.013815,
+        "oof_log_loss": 0.118459,
+        "oof_pr_auc": 0.895222,
+        "oof_f1": 0.918212,
+        "score": 0.029614500000000002,
+        "threshold": 0.29
+      },
+      "isotonic": {
+        "method": "isotonic",
+        "oof_brier": 0.02148,
+        "oof_ece": 0.002675,
+        "oof_log_loss": 0.107678,
+        "oof_pr_auc": 0.897861,
+        "oof_f1": 0.918033,
+        "score": 0.022817499999999998,
+        "threshold": 0.415
+      }
+    },
+    "soft_voting_ensemble": {
+      "uncalibrated": {
+        "method": "uncalibrated",
+        "oof_brier": 0.03154,
+        "oof_ece": 0.072274,
+        "oof_log_loss": 0.158844,
+        "oof_pr_auc": 0.892435,
+        "oof_f1": 0.912473,
+        "score": 0.067677,
+        "threshold": 0.53
+      },
+      "sigmoid": {
+        "method": "sigmoid",
+        "oof_brier": 0.022626,
+        "oof_ece": 0.008744,
+        "oof_log_loss": 0.113252,
+        "oof_pr_auc": 0.894387,
+        "oof_f1": 0.915847,
+        "score": 0.026998,
+        "threshold": 0.57
+      },
+      "isotonic": {
+        "method": "isotonic",
+        "oof_brier": 0.022034,
+        "oof_ece": 0.00205,
+        "oof_log_loss": 0.110023,
+        "oof_pr_auc": 0.890581,
+        "oof_f1": 0.91385,
+        "score": 0.023059000000000003,
+        "threshold": 0.385
+      }
+    }
+  }
+}

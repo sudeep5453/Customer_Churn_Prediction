@@ -1,0 +1,15 @@
+{
+  "dataset_id": "ibm_telco",
+  "model_key": "xgboost_baseline",
+  "model_version": "ibm_telco-v20261230075926",
+  "decision_threshold": 0.3,
+  "calibration_method": "isotonic",
+  "selection_details": {
+    "threshold": 0.3,
+    "val_objective": "f1",
+    "val_f1_at_threshold": 0.638339,
+    "val_precision_at_threshold": 0.545902,
+    "val_recall_at_threshold": 0.768462
+  },
+  "note": "Threshold selected strictly from out-of-fold validation data. Distinct from risk bands."
+}

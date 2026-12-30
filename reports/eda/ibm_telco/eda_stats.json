@@ -1,0 +1,358 @@
+{
+  "dataset_id": "ibm_telco",
+  "display_name": "IBM Telco Customer Churn",
+  "row_count": 7021,
+  "column_count": 21,
+  "duplicate_rows": 0,
+  "missing_values": {
+    "customer_id": 0,
+    "gender": 0,
+    "senior_citizen": 0,
+    "partner": 0,
+    "dependents": 0,
+    "tenure": 0,
+    "phone_service": 0,
+    "multiple_lines": 0,
+    "internet_service": 0,
+    "online_security": 0,
+    "online_backup": 0,
+    "device_protection": 0,
+    "tech_support": 0,
+    "streaming_tv": 0,
+    "streaming_movies": 0,
+    "contract": 0,
+    "paperless_billing": 0,
+    "payment_method": 0,
+    "monthly_charges": 0,
+    "total_charges": 11,
+    "churn": 0
+  },
+  "missing_total": 11,
+  "target_distribution": {
+    "retain_0": 5164,
+    "churn_1": 1857,
+    "churn_rate": 0.264492,
+    "imbalance_ratio": 2.781
+  },
+  "numeric_summary": {
+    "tenure": {
+      "count": 7021,
+      "mean": 32.469,
+      "std": 24.535,
+      "min": 0.0,
+      "median": 29.0,
+      "max": 72.0,
+      "skew": 0.236
+    },
+    "monthly_charges": {
+      "count": 7021,
+      "mean": 64.852,
+      "std": 30.069,
+      "min": 18.25,
+      "median": 70.4,
+      "max": 118.75,
+      "skew": -0.224
+    },
+    "total_charges": {
+      "count": 7010,
+      "mean": 2290.353,
+      "std": 2266.821,
+      "min": 18.8,
+      "median": 1403.875,
+      "max": 8684.8,
+      "skew": 0.958
+    }
+  },
+  "outlier_summary_iqr": {
+    "tenure": {
+      "q1": 9.0,
+      "q3": 55.0,
+      "iqr": 46.0,
+      "lower_fence": -60.0,
+      "upper_fence": 124.0,
+      "outlier_count": 0,
+      "outlier_pct": 0.0
+    },
+    "monthly_charges": {
+      "q1": 35.75,
+      "q3": 89.9,
+      "iqr": 54.15,
+      "lower_fence": -45.475,
+      "upper_fence": 171.125,
+      "outlier_count": 0,
+      "outlier_pct": 0.0
+    },
+    "total_charges": {
+      "q1": 408.312,
+      "q3": 3807.838,
+      "iqr": 3399.525,
+      "lower_fence": -4690.975,
+      "upper_fence": 8907.125,
+      "outlier_count": 0,
+      "outlier_pct": 0.0
+    }
+  },
+  "categorical_churn_rates": {
+    "gender": [
+      {
+        "category": "Male",
+        "count": 3541,
+        "churn_rate": 0.2607
+      },
+      {
+        "category": "Female",
+        "count": 3480,
+        "churn_rate": 0.2684
+      }
+    ],
+    "senior_citizen": [
+      {
+        "category": "No",
+        "count": 5880,
+        "churn_rate": 0.235
+      },
+      {
+        "category": "Yes",
+        "count": 1141,
+        "churn_rate": 0.4163
+      }
+    ],
+    "partner": [
+      {
+        "category": "No",
+        "count": 3619,
+        "churn_rate": 0.3283
+      },
+      {
+        "category": "Yes",
+        "count": 3402,
+        "churn_rate": 0.1966
+      }
+    ],
+    "dependents": [
+      {
+        "category": "No",
+        "count": 4911,
+        "churn_rate": 0.3117
+      },
+      {
+        "category": "Yes",
+        "count": 2110,
+        "churn_rate": 0.1545
+      }
+    ],
+    "phone_service": [
+      {
+        "category": "Yes",
+        "count": 6339,
+        "churn_rate": 0.2661
+      },
+      {
+        "category": "No",
+        "count": 682,
+        "churn_rate": 0.2493
+      }
+    ],
+    "multiple_lines": [
+      {
+        "category": "No",
+        "count": 3368,
+        "churn_rate": 0.2485
+      },
+      {
+        "category": "Yes",
+        "count": 2971,
+        "churn_rate": 0.2861
+      },
+      {
+        "category": "No phone service",
+        "count": 682,
+        "churn_rate": 0.2493
+      }
+    ],
+    "internet_service": [
+      {
+        "category": "Fiber optic",
+        "count": 3090,
+        "churn_rate": 0.4178
+      },
+      {
+        "category": "DSL",
+        "count": 2419,
+        "churn_rate": 0.1889
+      },
+      {
+        "category": "No",
+        "count": 1512,
+        "churn_rate": 0.0721
+      }
+    ],
+    "online_security": [
+      {
+        "category": "No",
+        "count": 3490,
+        "churn_rate": 0.4163
+      },
+      {
+        "category": "Yes",
+        "count": 2019,
+        "churn_rate": 0.1461
+      },
+      {
+        "category": "No internet service",
+        "count": 1512,
+        "churn_rate": 0.0721
+      }
+    ],
+    "online_backup": [
+      {
+        "category": "No",
+        "count": 3080,
+        "churn_rate": 0.3977
+      },
+      {
+        "category": "Yes",
+        "count": 2429,
+        "churn_rate": 0.2153
+      },
+      {
+        "category": "No internet service",
+        "count": 1512,
+        "churn_rate": 0.0721
+      }
+    ],
+    "device_protection": [
+      {
+        "category": "No",
+        "count": 3087,
+        "churn_rate": 0.3897
+      },
+      {
+        "category": "Yes",
+        "count": 2422,
+        "churn_rate": 0.225
+      },
+      {
+        "category": "No internet service",
+        "count": 1512,
+        "churn_rate": 0.0721
+      }
+    ],
+    "tech_support": [
+      {
+        "category": "No",
+        "count": 3465,
+        "churn_rate": 0.415
+      },
+      {
+        "category": "Yes",
+        "count": 2044,
+        "churn_rate": 0.1517
+      },
+      {
+        "category": "No internet service",
+        "count": 1512,
+        "churn_rate": 0.0721
+      }
+    ],
+    "streaming_tv": [
+      {
+        "category": "No",
+        "count": 2802,
+        "churn_rate": 0.3333
+      },
+      {
+        "category": "Yes",
+        "count": 2707,
+        "churn_rate": 0.3007
+      },
+      {
+        "category": "No internet service",
+        "count": 1512,
+        "churn_rate": 0.0721
+      }
+    ],
+    "streaming_movies": [
+      {
+        "category": "No",
+        "count": 2777,
+        "churn_rate": 0.3349
+      },
+      {
+        "category": "Yes",
+        "count": 2732,
+        "churn_rate": 0.2994
+      },
+      {
+        "category": "No internet service",
+        "count": 1512,
+        "churn_rate": 0.0721
+      }
+    ],
+    "contract": [
+      {
+        "category": "Month-to-month",
+        "count": 3853,
+        "churn_rate": 0.4264
+      },
+      {
+        "category": "Two year",
+        "count": 1695,
+        "churn_rate": 0.0283
+      },
+      {
+        "category": "One year",
+        "count": 1473,
+        "churn_rate": 0.1127
+      }
+    ],
+    "paperless_billing": [
+      {
+        "category": "Yes",
+        "count": 4161,
+        "churn_rate": 0.3343
+      },
+      {
+        "category": "No",
+        "count": 2860,
+        "churn_rate": 0.1629
+      }
+    ],
+    "payment_method": [
+      {
+        "category": "Electronic check",
+        "count": 2359,
+        "churn_rate": 0.4515
+      },
+      {
+        "category": "Mailed check",
+        "count": 1596,
+        "churn_rate": 0.1892
+      },
+      {
+        "category": "Bank transfer (automatic)",
+        "count": 1544,
+        "churn_rate": 0.1671
+      },
+      {
+        "category": "Credit card (automatic)",
+        "count": 1522,
+        "churn_rate": 0.1524
+      }
+    ]
+  },
+  "correlation_with_target": {
+    "tenure": -0.3515,
+    "monthly_charges": 0.1945,
+    "total_charges": -0.1984
+  },
+  "plots": [
+    "target_distribution.png",
+    "correlation_heatmap.png",
+    "numeric_distributions.png",
+    "outlier_boxplots.png",
+    "tenure_vs_churn.png",
+    "contract_and_internet_vs_churn.png",
+    "monthly_charges_vs_churn.png"
+  ]
+}

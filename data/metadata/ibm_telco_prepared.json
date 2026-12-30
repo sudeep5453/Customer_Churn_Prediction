@@ -1,0 +1,75 @@
+{
+  "dataset_id": "ibm_telco",
+  "display_name": "IBM Telco Customer Churn",
+  "prepared_at_utc": "2026-12-30T07:02:20.858561+00:00",
+  "raw_file": "data\\raw\\ibm_telco_churn.csv",
+  "raw_sha256": "4ac2254672353153ca277e7d651dd7aa2239ca2a90c5af65ae9b7853a82c9c68",
+  "processed_file": "data\\processed\\ibm_telco_processed.csv",
+  "processed_sha256": "892ae5f7b563029509e3035ab54f9e10ecd9981c330fc94380f175bf368cd1dc",
+  "raw_rows": 7043,
+  "dropped_duplicate_rows": 22,
+  "dropped_missing_target_rows": 0,
+  "final_rows": 7021,
+  "columns": [
+    "customer_id",
+    "gender",
+    "senior_citizen",
+    "partner",
+    "dependents",
+    "tenure",
+    "phone_service",
+    "multiple_lines",
+    "internet_service",
+    "online_security",
+    "online_backup",
+    "device_protection",
+    "tech_support",
+    "streaming_tv",
+    "streaming_movies",
+    "contract",
+    "paperless_billing",
+    "payment_method",
+    "monthly_charges",
+    "total_charges",
+    "churn"
+  ],
+  "missing_values_for_in_fold_imputation": {
+    "total_charges": 11
+  },
+  "numeric_features": [
+    "tenure",
+    "monthly_charges",
+    "total_charges"
+  ],
+  "categorical_features": [
+    "gender",
+    "senior_citizen",
+    "partner",
+    "dependents",
+    "phone_service",
+    "multiple_lines",
+    "internet_service",
+    "online_security",
+    "online_backup",
+    "device_protection",
+    "tech_support",
+    "streaming_tv",
+    "streaming_movies",
+    "contract",
+    "paperless_billing",
+    "payment_method"
+  ],
+  "sensitive_attributes_excluded_by_default": [
+    "gender",
+    "senior_citizen",
+    "partner",
+    "dependents"
+  ],
+  "target_distribution": {
+    "stay_0": 5164,
+    "churn_1": 1857,
+    "churn_rate": 0.264492
+  },
+  "has_monthly_charges": true,
+  "leakage_note": "No scaling, encoding, imputation, feature selection, or oversampling is performed in prepare_dataset.py. Those transformations are fitted strictly inside training folds."
+}

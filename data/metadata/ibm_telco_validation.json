@@ -1,0 +1,53 @@
+{
+  "dataset_id": "ibm_telco",
+  "validated_at_utc": "2026-12-30T07:02:10.287468+00:00",
+  "valid": true,
+  "raw_file": "data\\raw\\ibm_telco_churn.csv",
+  "sha256": "4ac2254672353153ca277e7d651dd7aa2239ca2a90c5af65ae9b7853a82c9c68",
+  "checksum_matches_metadata": true,
+  "row_count": 7043,
+  "expected_rows": 7043,
+  "column_count": 21,
+  "columns": [
+    "customer_id",
+    "gender",
+    "senior_citizen",
+    "partner",
+    "dependents",
+    "tenure",
+    "phone_service",
+    "multiple_lines",
+    "internet_service",
+    "online_security",
+    "online_backup",
+    "device_protection",
+    "tech_support",
+    "streaming_tv",
+    "streaming_movies",
+    "contract",
+    "paperless_billing",
+    "payment_method",
+    "monthly_charges",
+    "total_charges",
+    "churn"
+  ],
+  "missing_values": {},
+  "blank_string_values": {},
+  "non_numeric_in_numeric_cols": {
+    "total_charges": 11
+  },
+  "duplicate_rows": 0,
+  "duplicate_ids": {},
+  "target_stats": {
+    "churn_1": 1869,
+    "stay_0": 5174,
+    "unrecognized": 0,
+    "total_valid": 7043,
+    "churn_rate": 0.26537,
+    "imbalance_ratio": 2.768
+  },
+  "issues": [],
+  "warnings": [
+    "Column 'total_charges' has 11 non-numeric entries requiring coercion/imputation."
+  ]
+}
